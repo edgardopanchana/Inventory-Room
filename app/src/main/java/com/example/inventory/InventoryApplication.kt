@@ -48,7 +48,7 @@ class InventoryApplication : Application() {
     lateinit var container: AppContainer
 
     /**
-     * Método del ciclo de vida invocado exactamente una vez cuando el proceso de la
+     * Metodo del ciclo de vida invocado exactamente una vez cuando el proceso de la
      * aplicación arranca.
      */
     override fun onCreate() {

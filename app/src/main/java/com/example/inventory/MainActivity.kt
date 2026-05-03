@@ -35,7 +35,7 @@ import com.example.inventory.ui.theme.InventoryTheme
 class MainActivity : ComponentActivity() {
 
     /**
-     * Método del ciclo de vida que se llama cuando se crea la actividad.
+     * Metodo del ciclo de vida que se llama cuando se crea la actividad.
      * Aquí se configura la UI inicial y el entorno gráfico de la aplicación.
      *
      * @param savedInstanceState Si la actividad se está reiniciando después de haber sido
@@ -59,7 +59,7 @@ class MainActivity : ComponentActivity() {
             InventoryTheme {
                 // Surface es un contenedor de Material Design que establece el color de
                 // fondo predeterminado y maneja la elevación. Se expande para ocupar
-                // todo el tamaño disponible en la pantalla.
+                // el tamano disponible en la pantalla
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                 ) {

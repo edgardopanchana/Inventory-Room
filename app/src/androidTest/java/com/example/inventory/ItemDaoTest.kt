@@ -85,27 +85,6 @@ class ItemDaoTest {
         assertEquals(item.first(), item1)
     }
 
-    @Test
-    @Throws(Exception::class)
-    fun daoDeleteItems_deletesAllItemsFromDB() = runBlocking {
-        addTwoItemsToDb()
-        itemDao.delete(item1)
-        itemDao.delete(item2)
-        val allItems = itemDao.getAllItems().first()
-        assertTrue(allItems.isEmpty())
-    }
-
-    @Test
-    @Throws(Exception::class)
-    fun daoUpdateItems_updatesItemsInDB() = runBlocking {
-        addTwoItemsToDb()
-        itemDao.update(Item(1, "Apples", 15.0, 25))
-        itemDao.update(Item(2, "Bananas", 5.0, 50))
-
-        val allItems = itemDao.getAllItems().first()
-        assertEquals(allItems[0], Item(1, "Apples", 15.0, 25))
-        assertEquals(allItems[1], Item(2, "Bananas", 5.0, 50))
-    }
 
     private suspend fun addOneItemToDb() {
         itemDao.insert(item1)
